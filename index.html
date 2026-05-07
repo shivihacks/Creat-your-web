@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SARKARI DIGITAL CODING SEVA KENDRA - GOVERNMENT OF INDIA PORTAL</title>
+    <style>
+        /* CSS JO WEBSITE KO GHATIYA AUR PURANA DIKHAYEGI */
+        body { background-color: #d3d3d3; font-family: "Times New Roman", serif; margin: 0; padding: 0; color: #000; overflow-x: hidden; }
+        
+        /* Top Utility Bar */
+        .top-bar { background: #333; color: white; padding: 5px; font-size: 12px; display: flex; justify-content: space-between; }
+        .top-bar a { color: white; text-decoration: none; margin: 0 10px; }
+
+        /* Header Section */
+        header { background: #fff; border-bottom: 5px solid #ff9933; padding: 10px; text-align: center; }
+        .emblem { height: 100px; }
+        .header-text h1 { margin: 5px; font-size: 24px; color: #000080; text-transform: uppercase; }
+        .header-text h2 { margin: 0; font-size: 18px; color: #128807; }
+
+        /* Navigation - Ek dam confusing */
+        nav { background: #000080; color: white; display: flex; flex-wrap: wrap; padding: 5px 0; border-bottom: 3px solid red; }
+        nav a { color: white; padding: 10px 15px; text-decoration: none; font-weight: bold; border-right: 1px solid white; font-size: 13px; }
+        nav a:hover { background: #ff9933; }
+
+        /* Marquees - Jo dimag kharab karein */
+        .marquee-container { background: #ffff00; color: #ff0000; border-bottom: 1px solid black; font-weight: bold; }
+
+        /* Main Body Layout */
+        .wrapper { display: flex; width: 100%; }
+
+        /* Left Sidebar - Faltu Links */
+        .sidebar-left { width: 20%; background: #eee; border-right: 2px solid #999; padding: 10px; font-size: 12px; }
+        .sidebar-left h3 { background: #000080; color: white; padding: 5px; font-size: 14px; }
+        .sidebar-left ul { list-style: none; padding: 0; }
+        .sidebar-left li { border-bottom: 1px solid #ccc; padding: 8px 0; }
+        .sidebar-left a { color: blue; text-decoration: none; }
+        .sidebar-left a:hover { text-decoration: underline; }
+
+        /* Main Content - Form Area */
+        main { width: 60%; padding: 20px; background: white; border-right: 2px solid #999; }
+        .form-box { border: 2px solid #000; padding: 15px; background: #fdfdfd; position: relative; }
+        .form-box h2 { text-align: center; background: #008000; color: white; padding: 10px; margin-top: 0; }
+        
+        .price-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        .price-table th, .price-table td { border: 1px solid black; padding: 10px; font-size: 14px; text-align: center; }
+        .price-table th { background: #eee; }
+
+        label { display: block; margin-top: 15px; font-weight: bold; color: #b22222; }
+        input, select, textarea { width: 96%; padding: 10px; border: 1px solid #777; background: #fffcea; font-family: sans-serif; }
+        
+        .btn-submit { background: #ff0000; color: white; font-size: 20px; font-weight: bold; padding: 15px; width: 100%; border: 5px outset #999; cursor: pointer; margin-top: 20px; }
+        .btn-submit:hover { background: #cc0000; border-style: inset; }
+
+        /* Right Sidebar - Notifications */
+        .sidebar-right { width: 20%; background: #f9f9f9; padding: 10px; font-size: 12px; }
+        .blink { animation: blinker 0.8s linear infinite; color: red; font-weight: bold; }
+        @keyframes blinker { 50% { opacity: 0; } }
+
+        /* Footer */
+        footer { background: #333; color: white; text-align: center; padding: 30px; font-size: 12px; border-top: 10px solid #128807; }
+
+        /* Extra Stuff to make it long */
+        .notice-board { border: 1px solid #333; height: 150px; overflow-y: scroll; padding: 5px; background: #fff; margin-bottom: 20px; }
+        .stamp { position: absolute; top: 50px; right: 10px; border: 3px solid red; color: red; padding: 5px; transform: rotate(15deg); font-weight: bold; opacity: 0.5; }
+
+    </style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+    <div>भारत सरकार | Government of India</div>
+    <div>
+        <a href="#">A+</a> <a href="#">A</a> <a href="#">A-</a> | 
+        <a href="#">English</a> | <a href="#">हिन्दी</a>
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" class="emblem" alt="Emblem">
+    <div class="header-text">
+        <h1>सूचना एवं कोडिंग विकास विभाग</h1>
+        <h2>Department of IT and Coding Services (DICT)</h2>
+    </div>
+</header>
+
+<!-- Nav -->
+<nav>
+    <a href="#">होम</a>
+    <a href="#">हमारे बारे में</a>
+    <a href="#">योजनाएं</a>
+    <a href="#">निविदा (Tenders)</a>
+    <a href="#">प्रोजेक्ट्स</a>
+    <a href="#">ई-गवर्नेंस</a>
+    <a href="#">डाउनलोड</a>
+    <a href="#">आरक्षण</a>
+    <a href="#">भर्ती (Recruitment)</a>
+    <a href="#">संपर्क</a>
+</nav>
+
+<!-- Scrolling News -->
+<div class="marquee-container">
+    <marquee scrollamount="5">नया अपडेट: पाइथन टूल्स और ऑटोमेशन के लिए आवेदन आमंत्रित किए जाते हैं | वेबसाइट डिजाइन मात्र ₹500 से शुरू | बजट के अनुसार ₹2,00,000 तक के प्रोजेक्ट्स स्वीकार्य |</marquee>
+</div>
+
+<div class="wrapper">
+    <!-- Left Sidebar -->
+    <aside class="sidebar-left">
+        <h3>महत्वपूर्ण लिंक्स</h3>
+        <ul>
+            <li><a href="#">डिजिटल इंडिया पोर्टल</a></li>
+            <li><a href="#">आधार कोडिंग लिंक</a></li>
+            <li><a href="#">पैन कार्ड सर्विसेज</a></li>
+            <li><a href="#">जीएसटी कोडिंग टूल्स</a></li>
+            <li><a href="#">सरकारी सॉफ्टवेयर लिस्ट</a></li>
+            <li><a href="#">वेबसाइट ऑडिट 2024</a></li>
+            <li><a href="#">पाइथन लाइब्रेरी गाइड</a></li>
+            <li><a href="#">डाटा प्राइवेसी रूल्स</a></li>
+            <li><a href="#">साइबर सुरक्षा गाइडलाइन</a></li>
+            <li><a href="#">पुराने प्रोजेक्ट्स का डेटा</a></li>
+            <li><a href="#">राज्य स्तरीय कोडिंग</a></li>
+            <li><a href="#">जिला स्तरीय कोडिंग</a></li>
+            <li><a href="#">ग्राम कोडिंग योजना</a></li>
+            <li><a href="#">कोडिंग ट्रेनिंग सेंटर</a></li>
+            <li><a href="#">फीडबैक फॉर्म</a></li>
+        </ul>
+        <img src="https://www.digitalindia.gov.in/writereaddata/files/styles/medium/public/logo/digital-india-logo.png" width="100%" alt="DI">
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+        <div class="form-box">
+            <div class="stamp">OFFICIAL PORTAL</div>
+            <h2>ऑनलाइन आवेदन प्रपत्र (Coding Order Form)</h2>
+            
+            <p><strong>सेवा शुल्क विवरण (Service Charges):</strong></p>
+            <table class="price-table">
+                <tr style="background: #000080; color: white;">
+                    <th>विवरण (Description)</th>
+                    <th>शुल्क (Charges)</th>
+                </tr>
+                <tr>
+                    <td>Static Web (HTML, CSS, JS)</td>
+                    <td>₹ 500/- Fixed</td>
+                </tr>
+                <tr>
+                    <td>Basic Python Automation Tool</td>
+                    <td>₹ 2,000/- to ₹ 10,000/-</td>
+                </tr>
+                <tr>
+                    <td>Advanced Python Pro Tool</td>
+                    <td>₹ 10,000/- to ₹ 50,000/-</td>
+                </tr>
+                <tr>
+                    <td>Enterprise Level Python Software</td>
+                    <td>₹ 50,000/- to ₹ 2,00,000/-</td>
+                </tr>
+            </table>
+
+            <!-- Form -->
+            <form id="orderForm">
+                <label>आवेदक का पूरा नाम (Full Name):</label>
+                <input type="text" id="name" required placeholder="अपना पूरा नाम लिखें">
+
+                <label>ईमेल पता (Email ID):</label>
+                <input type="email" id="email" required placeholder="username@gmail.com">
+
+                <label>मोबाइल नंबर (Mobile No.):</label>
+                <input type="text" id="mobile" required placeholder="+91">
+
+                <label>प्रोजेक्ट का प्रकार (Project Type):</label>
+                <select id="ptype">
+                    <option value="WEB_500">Website Design (HTML/CSS/JS) - ₹500</option>
+                    <option value="PY_BASIC">Python Tool (Basic) - ₹2,000+</option>
+                    <option value="PY_MID">Python Tool (Intermediate) - ₹20,000+</option>
+                    <option value="PY_HIGH">Python Tool (Advance) - ₹2,00,000</option>
+                </select>
+
+                <label>विस्तृत जानकारी (Description):</label>
+                <textarea id="msg" rows="6" placeholder="अपना काम विस्तार से बताएं..."></textarea>
+
+                <p style="font-size: 11px; color: gray;">* ध्यान दें: सबमिट करने पर आपका Gmail ऐप खुलेगा, वहां से 'Send' बटन दबाना अनिवार्य है।</p>
+                
+                <button type="button" class="btn-submit" onclick="submitToGmail()">सबमिट करें / SUBMIT APPLICATION</button>
+            </form>
+        </div>
+
+        <br>
+        <div style="background: #fffbe6; border: 1px dashed black; padding: 10px; font-size: 13px;">
+            <h4 style="margin: 0; color: red;">नियम एवं शर्तें (Rules):</h4>
+            <ol>
+                <li>ऑर्डर देने के बाद 24 घंटे में संपर्क किया जाएगा।</li>
+                <li>पाइथन टूल्स की कोडिंग जटिलता के आधार पर रेट बदल सकते हैं।</li>
+                <li>अग्रिम भुगतान (Advance Payment) अनिवार्य हो सकता है।</li>
+                <li>वेबसाइट के लिए कंटेंट ग्राहक को स्वयं देना होगा।</li>
+            </ol>
+        </div>
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar-right">
+        <h3 style="border-bottom: 2px solid red;">ताज़ा समाचार <span class="blink">NEW</span></h3>
+        <div class="notice-board">
+            <p>1. <a href="#">पाइथन 3.12 कोडिंग गाइडलाइन जारी।</a></p>
+            <p>2. <a href="#">₹500 वाली वेबसाइट स्कीम की अवधि बढ़ाई गई।</a></p>
+            <p>3. <a href="#">सॉफ्टवेयर लाइसेंसिंग में बदलाव।</a></p>
+            <p>4. <a href="#">डिजिटल साक्षरता पुरस्कार 2024।</a></p>
+            <p>5. <a href="#">सर्वर मेंटेनेंस नोटिस - रात 12 बजे।</a></p>
+            <p>6. <a href="#">नए टूल्स के लिए API एक्सेस।</a></p>
+            <p>7. <a href="#">कोडिंग प्रतियोगिता में भाग लें।</a></p>
+            <p>8. <a href="#">पुराने बिलों का भुगतान जल्द करें।</a></p>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px;">
+            <p>Visitor Count:</p>
+            <div style="background: #000; color: #0f0; font-family: monospace; padding: 5px; font-size: 20px;">
+                0000009191
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; border: 1px solid #ccc; padding: 5px;">
+            <p><strong>Helpdesk:</strong><br>
+            Email: chhatrapaltomar91@gmail.com<br>
+            Time: 10:00 AM to 5:00 PM</p>
+        </div>
+    </aside>
+</div>
+
+<!-- Extra Long Content for "Reach" Look -->
+<section style="padding: 20px; background: #eee; font-size: 12px; border-top: 1px solid #999;">
+    <h4>योजनाओं का विवरण (Detailed Schemes)</h4>
+    <p>यह पोर्टल विशेष रूप से उन लोगों के लिए बनाया गया है जो किफायती दरों पर कोडिंग सेवा प्राप्त करना चाहते हैं। यहाँ HTML से लेकर उच्च स्तरीय पाइथन प्रोग्रामिंग तक के समाधान उपलब्ध हैं। सरकार की डिजिटल इंडिया पहल को ध्यान में रखते हुए, हम छोटे उद्यमियों के लिए ₹500 में वेबसाइट सेटअप प्रदान कर रहे हैं। वहीं, औद्योगिक स्तर पर ₹2,00,000 तक के जटिल पाइथन ऑटोमेशन और डेटा एनालिसिस टूल्स विकसित किए जा रहे हैं।</p>
+</section>
+
+<footer>
+    <div style="display: flex; justify-content: space-around; margin-bottom: 20px;">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/95/Digital_India_logo.svg/1200px-Digital_India_logo.svg.png" height="50">
+        <img src="https://www.nic.in/wp-content/uploads/2019/04/nic-logo.png" height="50">
+        <img src="https://india.gov.in/sites/upload_files/npi/files/logo_1.png" height="50">
+    </div>
+    <p>वेबसाइट का स्वामित्व एवं रख-रखाव: <strong>छत्रपाल तोमर (Chhatrapal Tomar) Coding Cell</strong></p>
+    <p>सामग्री का प्रबंधन सूचना प्रौद्योगिकी विभाग द्वारा किया जाता है। कॉपीराइट © 2024</p>
+    <p>Last Updated: Oct 2024 | Version 2.0.91</p>
+</footer>
+
+<script>
+    function submitToGmail() {
+        var name = document.getElementById('name').value;
+        var email = document.getElementById('email').value;
+        var mobile = document.getElementById('mobile').value;
+        var project = document.getElementById('ptype').value;
+        var msg = document.getElementById('msg').value;
+
+        if(name == "" || mobile == "" || email == "") {
+            alert("Kripya sabhi anivarya (Required) field bharein!");
+            return;
+        }
+
+        var subject = "Naya Coding Order - " + project;
+        var body = "ORDER DETAILS:\n" +
+                   "--------------------------\n" +
+                   "Name: " + name + "\n" +
+                   "Mobile: " + mobile + "\n" +
+                   "Email: " + email + "\n" +
+                   "Project Type: " + project + "\n" +
+                   "Message: " + msg + "\n" +
+                   "--------------------------\n" +
+                   "Submitted from Sarkari Portal v2";
+
+        var mailtoUrl = "mailto:chhatrapaltomar91@gmail.com" + 
+                        "?subject=" + encodeURIComponent(subject) + 
+                        "&body=" + encodeURIComponent(body);
+
+        // Gmail Open
+        window.location.href = mailtoUrl;
+    }
+</script>
+
+</body>
+</html>
